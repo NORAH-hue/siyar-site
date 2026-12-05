@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>سيار | رحلات داخل السعودية</title>
+<meta name="description" content="سيار للسياحة الداخلية والنقل وتنظيم الرحلات والفعاليات في المملكة العربية السعودية.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="#home">سيار</a>
+  <nav id="nav">
+    <a href="#home" data-en="Home">الرئيسية</a><a href="#about" data-en="About">نبذة عنا</a><a href="#services" data-en="Services">الخدمات</a>
+    <a href="#booking" data-en="Book a trip">اطلب رحلة</a><a href="#partners" data-en="Partners">الشركاء</a><a href="#news" data-en="News">الأخبار</a>
+    <a href="#translator" data-en="Translator">المترجم السياحي</a><a href="#contact" data-en="Contact">تواصل</a>
+  </nav>
+  <button id="lang">English</button>
+</header>
+<a class="btn dark fab" href="#translator" data-en="Tourist translator">المترجم السياحي</a>
+<main>
+
+<section class="page" id="p-home">
+  <div class="hero"><h1 data-en="Saudi Arabia, as you've never seen it">السعودية، كما لم ترها من قبل</h1>
+    <p data-en="Tailor-made trips, comfortable transport and local experiences from start to finish.">رحلات مصممة لك، وتنقل مريح، وتجارب محلية من البداية إلى النهاية.</p>
+    <div><a class="btn" href="#booking" data-en="Request your trip">اطلب رحلتك</a></div></div>
+  <h2 data-en="Destinations">الوجهات</h2><div class="grid" id="trips"></div>
+  <h2 data-en="How it works">كيف تعمل الخدمة</h2>
+  <div class="steps"><div data-en="1. Browse">1. تصفح الخدمات</div><div data-en="2. Choose a service">2. اختر الخدمة</div><div data-en="3. Send your request">3. أرسل الطلب</div><div data-en="4. Review details and cost">4. راجع التفاصيل والتكلفة</div><div data-en="5. Confirm booking">5. أكّد الحجز</div></div>
+  <h2 data-en="Reviews">آراء العملاء</h2><div class="grid" id="reviews"></div>
+  <form id="f-review"><h3 data-en="Share your experience">شاركنا تجربتك</h3>
+    <input name="name" placeholder="الاسم" required maxlength="60"><select name="rating"><option>5</option><option>4</option><option>3</option><option>2</option><option>1</option></select>
+    <textarea name="comment" placeholder="تقييمك" required maxlength="400"></textarea><button class="btn dark" data-en="Send review">أرسل التقييم</button><div class="msg"></div></form>
+</section>
+
+<section class="page" id="p-about"><h1 data-en="About Siyar">نبذة عن سيار</h1>
+  <p data-en="Siyar is a Saudi company for domestic tourism and transport. We organize events and integrated trips tailored to each client, so you know every detail of your trip in advance.">سيار شركة سعودية للنقل والسياحة الداخلية، تنظّم الفعاليات والرحلات المتكاملة وفق احتياجات العميل ورغبته، ليعرف العميل تفاصيل رحلته مسبقاً.</p>
+  <h2 data-en="Vision">الرؤية</h2><p data-en="A comfortable, organized trip experience across the Kingdom.">تجربة سفر منظمة ومريحة في كل مناطق المملكة.</p>
+  <h2 data-en="Mission">الرسالة</h2><p data-en="Make discovering Saudi Arabia easy for residents and visitors.">تسهيل اكتشاف السعودية للمقيمين والزوار.</p></section>
+
+<section class="page" id="p-services"><h1 data-en="Services">خدماتنا</h1>
+  <div class="grid" id="svc"></div></section>
+
+<section class="page" id="p-booking"><h1 data-en="Request a trip">طلب رحلة</h1>
+  <form id="f-booking">
+    <input name="name" placeholder="الاسم" required maxlength="80"><input name="phone" placeholder="الجوال" required maxlength="25">
+    <input name="email" type="email" placeholder="البريد الإلكتروني" maxlength="100"><input name="nationality" placeholder="الجنسية" maxlength="50">
+    <select name="destination" id="dest"></select><input name="travel_date" type="date" required>
+    <input name="travelers" type="number" min="1" max="200" value="1" required>
+    <select name="trip_type"><option value="فردية">فردية</option><option value="عائلية">عائلية</option><option value="جماعية">جماعية</option><option value="شركات">شركات</option></select>
+    <input name="budget" placeholder="الميزانية التقريبية" maxlength="40">
+    <label><input type="checkbox" name="interpreter" style="width:auto"> أحتاج مترجماً</label>
+    <select name="interpreter_lang" id="ilang"></select>
+    <textarea name="notes" placeholder="ملاحظات" maxlength="600"></textarea>
+    <p class="muted">الأسعار وشروط التعديل والإلغاء تؤكدها الشركة قبل تثبيت الحجز.</p>
+    <button class="btn dark" data-en="Send request">أرسل الطلب</button><div class="msg"></div></form></section>
+
+<section class="page" id="p-partners"><h1 data-en="Partners">الشركاء</h1><div class="grid" id="partners"></div></section>
+<section class="page" id="p-news"><h1 data-en="News">الأخبار</h1><div class="grid" id="news"></div></section>
+
+<section class="page" id="p-contact"><h1 data-en="Contact & support">التواصل والدعم</h1>
+  <p>info@siyar.sa · bookings@siyar.sa · support@siyar.sa · partners@siyar.sa</p>
+  <p>الأحد–الخميس 9ص–9م · الجمعة 4م–9م · السبت 10ص–6م · دعم طارئ للرحلات الجارية 24/7</p>
+  <p id="open" class="muted"></p>
+  <form id="f-contact"><input name="name" placeholder="الاسم" required maxlength="80"><input name="email" type="email" placeholder="البريد" required maxlength="100">
+    <textarea name="message" placeholder="رسالتك" required maxlength="1000"></textarea><button class="btn dark" data-en="Send">أرسل</button><div class="msg"></div></form></section>
+
+<section class="page" id="p-translator"><h1 data-en="Tourist translator">المترجم السياحي</h1>
+  <div class="grid"><div><label>من</label><select id="from"></select></div><div><label>إلى</label><select id="to"></select></div></div>
+  <textarea id="tin" rows="3" maxlength="500" placeholder="اكتب أو تحدث"></textarea>
+  <p><button class="btn dark" id="tgo">ترجم</button> <button class="btn" id="tmic">🎤</button> <button class="btn" id="tspeak">🔊</button> <button class="btn" id="tcopy">نسخ</button></p>
+  <div class="tr-out" id="tout"></div><div class="msg"></div>
+  <h2>عبارات مفيدة</h2><div id="phrases"></div></section>
+
+<section class="page" id="p-admin"><h1>لوحة التحكم</h1><div id="admin"></div></section>
+</main>
+<footer>© سيار · <a href="#admin">دخول الإدارة</a></footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+<script src="/config.js"></script><script src="/app.js"></script>
+</body></html>
